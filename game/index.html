@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>LUMEN HARVEST — arcade</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #05060f; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { position: relative; }
+  canvas { display: block; background: #05060f; border-radius: 6px;
+           box-shadow: 0 0 60px rgba(80, 120, 255, 0.25); }
+  #hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+          color: #5a6b8c; font: 12px/1.4 system-ui, sans-serif; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="720"></canvas>
+  <div id="hint">MOUSE / ARROWS move &nbsp;·&nbsp; SPACE / CLICK dash &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M sound &nbsp;·&nbsp; R restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
